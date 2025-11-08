@@ -1,0 +1,5 @@
+{
+  "name": "ITax Guide",
+  "description": "An AI-powered chat application to help beginners understand and file their taxes in India. It provides simplified explanations, guidance on deductions, and collates information from the public domain.",
+  "requestFramePermissions": []
+}
